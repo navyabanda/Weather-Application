@@ -1,0 +1,79 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+.weather-card {
+    width: 100%;
+    max-width: 1000px;
+    padding: 20px;
+    margin: auto;
+}
+#forecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+}
+.forecast-card {
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    padding: 14px;
+    min-width: 110px;
+    text-align: center;
+    background: transparent;
+    flex-shrink: 0;
+}
+.forecast-card img {
+    width: 40px;
+}
+@media (max-width: 450px) {
+    .weather-card {
+
+        max-width: 300px;
+        padding: 20px;
+        margin: auto;
+    }
+    .forecast-card {
+        min-width: 95px;
+        padding: 10px;
+        font-size: 13px;
+    }
+    .forecast-card img {
+        width: 32px;
+    }
+    #forecast {
+        gap: 10px;
+    }
+}
+
+@media (min-width: 450px) and (max-width: 800px) {
+
+    .weather-card {
+        max-width: 100%;
+    }
+    .forecast-card {
+        min-width: 140px;
+        padding: 12px;
+    }
+    .forecast-card img {
+        width: 36px;
+    }
+}
+
+@media (min-width: 800px) and (max-width:1000px) {
+    .weather-card {
+        max-width: 770px;
+    }
+
+    .forecast-card {
+        min-width: 160px;
+        padding: 20px;
+    }
+
+    .forecast-card img {
+        width: 45px;
+    }
+}
